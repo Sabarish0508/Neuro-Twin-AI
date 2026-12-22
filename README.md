@@ -1,182 +1,99 @@
-# \# NeuroTwin AI
+NeuroTwin AI
+Smart Manufacturing & Supply Chain Analytics Platform for MSMEs
+NeuroTwin AI is a full-stack intelligent manufacturing platform designed to help Micro, Small, and Medium Enterprises (MSMEs) optimize production, monitor machine performance, minimize operational waste, and improve sustainability through AI-powered insights and data-driven analytics.
 
-# 
+Key Features
+Dashboard: Monitor production KPIs, operational performance, and factory activities.
 
-# \*\*Smart Manufacturing \& Supply Chain Analytics Platform for MSMEs\*\*
+Digital Twin: Visualize machine operations and monitor equipment performance.
 
-# 
+AI Assistant: Receive intelligent insights and recommendations for manufacturing operations.
 
-# NeuroTwin AI is a full-stack intelligent manufacturing platform designed to help Micro, Small, and Medium Enterprises (MSMEs) optimize production, monitor machine performance, reduce operational waste, and improve sustainability through AI-powered insights and data-driven analytics.
+AI Optimization: Improve production efficiency and support smarter operational decisions.
 
-# 
+Machine Monitoring: Track machine health, status, and performance.
 
-# \## Key Features
+WasteDNA: Analyze waste generation and identify opportunities for waste reduction.
 
-# 
+Energy & Sustainability: Monitor energy consumption and sustainability metrics.
 
-# \- \*\*Dashboard:\*\* Monitor production KPIs, operational performance, and factory activities.
+Inventory & Supply Chain: Manage inventory, orders, suppliers, and factory resources.
 
-# \- \*\*Digital Twin:\*\* Visualize machine operations and monitor equipment performance.
+Maintenance Management: Track maintenance activities and machine-related issues.
 
-# \- \*\*AI Assistant:\*\* Get intelligent insights and recommendations for manufacturing operations.
+Reports & Analytics: Generate analytical reports to support informed decision-making.
 
-# \- \*\*AI Optimization:\*\* Support production optimization and smarter operational decisions.
+Technology Stack
+Frontend
 
-# \- \*\*Machine Monitoring:\*\* Track machine health, status, and performance.
+React.js
 
-# \- \*\*WasteDNA:\*\* Analyze waste generation and identify opportunities for waste reduction.
+Vite
 
-# \- \*\*Energy \& Sustainability:\*\* Monitor energy consumption and sustainability metrics.
+JavaScript
 
-# \- \*\*Inventory \& Supply Chain:\*\* Manage inventory, orders, suppliers, and factory resources.
+CSS
 
-# \- \*\*Maintenance Management:\*\* Track maintenance activities and machine-related issues.
+Recharts
 
-# \- \*\*Reports \& Analytics:\*\* Generate reports for informed decision-making.
+Framer Motion
 
-# 
+Lucide React
 
-# \## Technology Stack
+Backend
 
-# 
+Java
 
-# \*\*Frontend\*\*
+Spring Boot
 
-# \- React.js
+Maven
 
-# \- Vite
+Database
 
-# \- JavaScript
+MySQL
 
-# \- CSS
+H2 Database (Fallback)
 
-# \- Recharts
+AI Integration
 
-# \- Framer Motion
+Google Gemini API
 
-# \- Lucide React
+Project Structure
+NeuroTwin-AI/
+├── backend/       Spring Boot backend application
+├── database/      Database resources
+├── frontend/      Frontend application copy
+├── src/           React application source
+└── public/        Static assets
+Getting Started
+Prerequisites
+Ensure the following tools are installed:
 
-# 
+Node.js and npm
 
-# \*\*Backend\*\*
+Java JDK
 
-# \- Java
+Maven
 
-# \- Spring Boot
+MySQL (optional when using the H2 fallback)
 
-# \- Maven
+Frontend Setup
+npm install
+npm run dev
+Backend Setup
+Configure the required environment variables and database settings before starting the backend.
 
-# 
+mvn spring-boot:run -f backend/pom.xml
+Environment Configuration
+Configure the following environment variables:
 
-# \*\*Database\*\*
+GEMINI_API_KEY=your_gemini_api_key
+GEMINI_MODEL=gemini-3.5-flash-lite
+Refer to backend/src/main/resources/application.properties.template for configuration details.
 
-# \- MySQL
+Security Note: Never commit actual API keys, database passwords, or other sensitive credentials to the repository.
 
-# \- H2 Database (fallback)
+Project Objective
+NeuroTwin AI aims to empower MSMEs with intelligent manufacturing insights, improved resource utilization, reduced operational waste, and sustainable production practices.
 
-# 
-
-# \*\*AI Integration\*\*
-
-# \- Google Gemini API
-
-# 
-
-# \## Project Structure
-
-# 
-
-# \- `backend/` – Spring Boot backend application
-
-# \- `database/` – Database-related resources
-
-# \- `frontend/` – Frontend application copy
-
-# \- `src/` – React application source
-
-# \- `public/` – Static assets
-
-# 
-
-# \## Getting Started
-
-# 
-
-# \### Prerequisites
-
-# \- Node.js and npm
-
-# \- Java JDK
-
-# \- Maven
-
-# \- MySQL (optional when using H2 fallback)
-
-# 
-
-# \### Frontend Setup
-
-# 
-
-# ```bash
-
-# npm install
-
-# npm run dev
-
-# ```
-
-# 
-
-# \### Backend Setup
-
-# 
-
-# Configure the required environment variables and database settings, then run:
-
-# 
-
-# ```bash
-
-# mvn spring-boot:run -f backend/pom.xml
-
-# ```
-
-# 
-
-# \## Environment Configuration
-
-# 
-
-# Configure the following environment variables before running the backend:
-
-# 
-
-# ```env
-
-# GEMINI\_API\_KEY=your\_gemini\_api\_key
-
-# GEMINI\_MODEL=gemini-3.5-flash-lite
-
-# ```
-
-# 
-
-# Use `backend/src/main/resources/application.properties.template` as the configuration reference. Never commit actual API keys or database passwords.
-
-# 
-
-# \## Purpose
-
-# 
-
-# NeuroTwin AI aims to empower MSMEs with intelligent manufacturing insights, improved resource utilization, reduced waste, and sustainable operational practices.
-
-# 
-
-# \---
-
-# 
-
-# \*\*NeuroTwin AI – Smarter Manufacturing. Less Waste. Sustainable Growth.\*\*
-
+NeuroTwin AI | Smarter Manufacturing. Less Waste. Sustainable Growth.
